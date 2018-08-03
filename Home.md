@@ -1,9 +1,11 @@
+Wiki del canal #amicoders en Telegram
+
 ---
+
+Cómo funcionan las wikis de GitHub: 
 
 https://help.github.com/articles/about-github-wikis/
 
 <br>
 
-GCC 6.4.1 https://github.com/SteveMoody73/amiga-gcc/releases
-
----
+Los artículos salen en la barra de la derecha ------------->
