@@ -13,5 +13,5 @@ Si hemos podido compilar nuestro programa y queremos depurarlo vamos al Amiga y 
 
 Ya solo queda ir a CodeBlocks, poner un breakpoint y usar las funciones de depuración.
 
-Tengo un problema al terminar la sesión de depuración pues parece que no manda señal de break al debugger y no termina nunca. Habrá que buscarle solución.
+Tengo un problema al terminar la sesión de depuración pues parece que no manda señal de break al debugger y no termina nunca. Habrá que buscarle solución. (Parece que haciendo un Ctrl-C en el Shell del Amiga termina)
 
