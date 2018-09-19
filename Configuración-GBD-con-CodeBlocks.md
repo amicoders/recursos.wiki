@@ -1,6 +1,7 @@
 Bajamos el paquete de GCC. Podeis bajarlo ya compilado para Windows en [la web de Bebbo.](https://franke.ms/download/setup-amiga-gcc.exe)
 
 A continuación necesitamos el [gdbserver](https://franke.ms/amiga/bgdbserver_3.zip) para ser instalado en el lado Amiga (WinUAE o real). Copiando simplemente el ejecutable en AmigaOS:C vale.
+Tened en cuenta que hay que tener activada la **bsdsocket.library** en las prefs de WinUAE.
 
 Una vez instalado vamos a **CodeBlocks->Settings->Debugger**. Pinchamos en **Default** y en **Executable path:** seleccionamos nuestro GDB. Si lo hemos instalado por defecto estará en C:\amiga-gcc\bin\.
 
