@@ -17,3 +17,4 @@ Ya solo queda ir a CodeBlocks, poner un breakpoint y usar las funciones de depur
 
 Tengo un problema al terminar la sesión de depuración pues parece que no manda señal de break al debugger y no termina nunca. Habrá que buscarle solución. (Parece que haciendo un Ctrl-C en el Shell del Amiga termina)
 
+En caso de tener instalado Cygwin se puede producir un error al depurar. Ver https://stackoverflow.com/questions/18559506/codeblocks-gdb-cannot-open-file-error.
