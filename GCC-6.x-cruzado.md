@@ -119,6 +119,6 @@ int main(int argc, char *argv[])
 
 - Resultado:
 
-![](https://github.com/amicoders/resources/blob/master/Imágenes%20Wiki/ventana.png)
+![](https://github.com/amicoders/resources/blob/master/images/ventana.png)
 
 
